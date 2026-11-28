@@ -13,7 +13,7 @@ A beginner-friendly project that cleans a messy Excel sales file using Python an
   ## How to run the code
 
    ```bash
-   pip install -r requirements.txt
+   pip install -r requirements(1).txt
    ```
    ```bash
    python sales_messy.py
