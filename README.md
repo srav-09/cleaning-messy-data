@@ -11,8 +11,12 @@ A beginner-friendly project that cleans a messy Excel sales file using Python an
 - Fills missing sales values with the median
 
   ## How to run the code
-  ```bash
-pip install -r requirements.txt
-python sales_messy.py
-```
-Run it from the terminal with the command above. Keep the Excel file in the same folder as the script.
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+   ```bash
+   python sales_messy.py
+   ```
+
+Keep the Excel file in the same folder as the script.
